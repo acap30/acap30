@@ -1,4 +1,4 @@
-# Hi, I'm Aleksandar Popović 👋
+# Hi, I'm Aleksandar👋
 
 🎓 Computer Science Student | Aspiring Full-Stack Developer
 
@@ -6,14 +6,16 @@ I'm a Computer Science student passionate about software development, building p
 
 ## 💻 Technologies & Tools
 
+**Programming Languages**
+- Python, JavaScript, TypeScript, C, C++, C#, Java
+
 **Frontend**
 - HTML, CSS, Tailwind CSS
-- JavaScript, TypeScript
 - React
 
 **Backend**
-- Python, FastAPI
-- C#, ASP.NET Core
+- FastAPI
+- ASP.NET Core
 - REST APIs
 
 **Databases**
@@ -22,8 +24,7 @@ I'm a Computer Science student passionate about software development, building p
 
 **Tools**
 - Git & GitHub
-- Visual Studio
-- VS Code
+- Linux
 
 ## 🚀 Featured Projects
 
